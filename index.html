@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dribble Rise</title><style>:root{--bg:#f6f8fc;--fg:#18233a;--mut:#5a6680;--acc:#2a63d8;--card:#fff;--bd:#dfe5f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1424;--fg:#e8edf7;--mut:#9aa6bd;--acc:#7fa8ff;--card:#161e32;--bd:#26304a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+a{color:var(--acc)}h1{font-size:1.6rem;margin:.4em 0}h2{font-size:1.15rem;margin:1.6em 0 .4em}nav a{margin-right:14px;font-weight:600;text-decoration:none}
+.lang a{padding:4px 10px;border:1px solid var(--bd);border-radius:999px;text-decoration:none;margin-left:6px}.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:8px 22px;margin-top:18px}
+section[lang]{display:none}section[lang].on{display:block}.mut{color:var(--mut);font-size:.9rem}footer{margin-top:28px}</style></head><body><main>
+<header><nav><a href="index.html">Dribble Rise</a><a href="privacy.html">Privacy / Gizlilik</a><a href="terms.html">Terms / Koşullar</a></nav>
+<div class="lang"><a href="?lang=tr">TR</a><a href="?lang=en">EN</a></div></header>
+<section lang="tr" class="card"><h1>Dribble Rise</h1><p>Topu sür, kabadayılardan kaç, şehrin zirvesine koş.</p><ul><li><a href="privacy.html?lang=tr">Gizlilik Politikası</a></li><li><a href="terms.html?lang=tr">Kullanım Koşulları</a></li></ul><p class="mut">Destek: <a href="mailto:team@varyosweld.com">team@varyosweld.com</a></p></section><section lang="en" class="card"><h1>Dribble Rise</h1><p>Dribble the ball, outrun the bullies, rise to the top of the city.</p><ul><li><a href="privacy.html?lang=en">Privacy Policy</a></li><li><a href="terms.html?lang=en">Terms of Use</a></li></ul><p class="mut">Support: <a href="mailto:team@varyosweld.com">team@varyosweld.com</a></p></section><footer class="mut">Dribble Rise · team@varyosweld.com</footer></main><script>(function(){var q=new URLSearchParams(location.search).get('lang');var l=(q||((navigator.language||'en').slice(0,2)==='tr'?'tr':'en'));
+document.querySelectorAll('section[lang]').forEach(function(s){s.classList.toggle('on',s.lang===l)});document.documentElement.lang=l;})();</script></body></html>
